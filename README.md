@@ -64,7 +64,7 @@ To contain immediate patient risk, restore eCRF data integrity, and prevent recu
 | File | Description | Status |
 | :--- | :--- | :---: |
 | [`README.md`](./README.md) | Technical project summary, SDV finding overview, CAPA structure, regulatory references, and simulation notice. | Current (`v1.0`) |
-| [`Proyect CLINICAL MONITORING VISIT REPORT (EN).pdf`](https://github.com/J-BrotonsPomares/clinical-monitoring-visit-report/blob/48649159c258dea559e1cb5f5fdc21a0b9ed8063/Proyect%20CLINICAL%20MONITORING%20VISIT%20REPORT%20(EN).pdf) | Executive Monitoring Visit Report & CAPA Plan Summary — **English Edition**. | Current (`v1.0`) |
+| [`Project CLINICAL MONITORING VISIT REPORT (EN).pdf`](https://github.com/J-BrotonsPomares/clinical-monitoring-visit-report/blob/48649159c258dea559e1cb5f5fdc21a0b9ed8063/Project%20CLINICAL%20MONITORING%20VISIT%20REPORT%20(EN).pdf) | Executive Monitoring Visit Report & CAPA Plan Summary — **English Edition**. | Current (`v1.0`) |
 | [`Proyecto CLINICAL MONITORING VISIT REPORT.pdf`](https://github.com/J-BrotonsPomares/clinical-monitoring-visit-report/blob/48649159c258dea559e1cb5f5fdc21a0b9ed8063/Proyecto%20CLINICAL%20MONITORING%20VISIT%20REPORT.pdf) | Executive Monitoring Visit Report & CAPA Plan Summary — **Spanish Edition**. | Current (`v1.0`) |
 
 ---
